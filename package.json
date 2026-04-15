@@ -1,0 +1,37 @@
+{
+  "name": "@phoenixaihub/offline-dictation",
+  "version": "1.0.0",
+  "description": "Free offline speech-to-text using Whisper — CLI daemon with hotkey trigger",
+  "main": "dist/index.js",
+  "bin": {
+    "offline-dictation": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "daemon": "node dist/cli.js daemon",
+    "test": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": ["whisper", "speech-to-text", "offline", "dictation", "transcription"],
+  "author": "PhoenixAI Hub",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phoenix-assistant/offline-ai-dictation-desktop.git"
+  },
+  "dependencies": {
+    "clipboardy": "^4.0.0",
+    "commander": "^12.1.0",
+    "chalk": "^5.3.0",
+    "globby": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0",
+    "vitest": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
